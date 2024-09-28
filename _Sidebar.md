@@ -1,13 +1,13 @@
 [Home](https://github.com/Lightning-64/Tide/wiki)
 
-### Mechanics
+#### Mechanics
 * TODO
 
-### Items
+#### Items
 * TODO
 
-### Entities
+#### Entities
 * TODO
 
-### Configuration
+#### Configuration
 * [Journal modifications](https://github.com/Lightning-64/Tide/wiki/Modifying-the-journal)
