@@ -2,10 +2,9 @@
 
 #### Mechanics
 * [Fishing minigame](https://github.com/Lightning-64/Tide/wiki/Fishing-Minigame)
-* [Bait](https://github.com/Lightning-64/Tide/wiki/Bait)
 
 #### Items
-* TODO
+* [Bait](https://github.com/Lightning-64/Tide/wiki/Bait)
 
 #### Entities
 * TODO
