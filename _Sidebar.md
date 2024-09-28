@@ -5,6 +5,7 @@
 
 #### Items
 * [Bait](https://github.com/Lightning-64/Tide/wiki/Bait)
+* [Fishing rods](https://github.com/Lightning-64/Tide/wiki/Fishing-Rods)
 
 #### Entities
 * TODO
