@@ -1,7 +1,7 @@
 [Home](https://github.com/Lightning-64/Tide/wiki)
 
 #### Mechanics
-* TODO
+* [Fishing minigame](https://github.com/Lightning-64/Tide/wiki/Fishing-Minigame)
 
 #### Items
 * TODO
