@@ -94,7 +94,7 @@ Removal data is stored in the `removals` folder at `data/tide/journal/removals`.
 
 ### Json file structure
 
-* **`item`**: This is the item ID of the fish that you want to remove! For example, if you want to remove trout from the journal, simply put in 'tide:trout' for this option. If you want to remove something like the sailfish, enter 'tide:sailfish'!
+* **`item`**: This is the item ID of the fish that you want to remove! For example, if you want to remove trout from the journal, simply put in `tide:trout` for this option. If you want to remove something like the sailfish, enter `tide:sailfish`!
 
 ---
 
