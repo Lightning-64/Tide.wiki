@@ -86,4 +86,16 @@ Fish profile data is stored in the `profiles` folder at `data/tide/journal/profi
 
 ---
 
+## Removing a fish
+
+As of version 1.3.3, you can remove existing profile entries from the journal! This could be done if there are conflicts. Note that this won't remove the item from the game itself, it will only remove the journal entry for the fish. This system will also work on modded fish.
+
+Removal data is stored in the `removals` folder at `data/tide/journal/removals`. To remove an entry, create a json file titled something like remove_name-of-fish, or modify the existing `example.json`
+
+### Json file structure
+
+* **`item`**: This is the item ID of the fish that you want to remove! For example, if you want to remove trout from the journal, simply put in 'tide:trout' for this option. If you want to remove something like the sailfish, enter 'tide:sailfish'!
+
+---
+
 That's all. If your page or profiles don't load properly or you can't see them in the mod, check to make sure everything is spelled and formatted correctly. Alternatively, you can look for parsing errors in the logs that might relate to the datapack.
