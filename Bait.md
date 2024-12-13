@@ -4,10 +4,13 @@ Bait can be held along with a fishing rod while fishing to increase speed and pr
 
 ## Usage
 
+### 1.4.0 and above:
+To use bait, drag the bait item over to the fishing rod in the inventory view and right click to fill an avaliable bait slot! The farthest left bait will be used.
+### 1.3.4 and below:
 To use bait, simply hold the item in your offhand while using a fishing rod in your main hand. 
 
 ![bait](https://github.com/user-attachments/assets/4e6f61f9-394c-42a0-986e-5519a98622db)
-_A player using bait to increase fishing speed_
+_A player using bait to increase fishing speed (pre-1.4)_
 
 ---
 
