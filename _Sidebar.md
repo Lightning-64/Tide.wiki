@@ -12,3 +12,4 @@
 
 #### Configuration
 * [Journal modifications](https://github.com/Lightning-64/Tide/wiki/Modifying-the-journal)
+* [Custom bobbers, hooks, lines](https://github.com/Lightning-64/Tide/wiki/Adding-custom-Bobbers,-Hooks,-or-Lines)
